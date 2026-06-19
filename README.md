@@ -2,7 +2,7 @@
 
 ### Intelligent Multi-Agent Healthcare Logistics Portal
 
-🌐 **Live Demo:** https://healthy-ai-agent.vercel.app/
+🌐 **Live Demo:** 
 
 ---
 
